@@ -1,0 +1,2 @@
+# Plan de hardware
+Equipo probado: Dell G15 5515, AMD Ryzen 5 5600H, 15.35 GB RAM reconocida, AMD Radeon integrada y NVIDIA RTX 3050 Laptop. Python 3.13, OpenVINO GenAI 2026.5.1.0, Qwen2-0.5B-Instruct INT4. Se seleccionó CPU explícitamente para evitar depender de aceleradores. La descarga observada fue aproximadamente 385 MB. Carga observada en dos corridas: 1.91 y 1.79 s. No se midió consumo energético, RAM pico ni comparación FP16/GPU. Para escalar, medir concurrencia, memoria y latencia antes de seleccionar hardware adicional.

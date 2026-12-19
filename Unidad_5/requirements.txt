@@ -1,0 +1,5 @@
+openvino-genai==2026.5.1.0
+openvino==2026.5.1
+openvino-tokenizers==2026.5.1.0
+numpy==2.5.5
+huggingface_hub==2.8.0
