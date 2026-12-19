@@ -10,3 +10,22 @@ Proyecto de la Unidad 4 de AI for Future Workforce. El agente interpreta solicit
 
 ## Alcance de las pruebas
 El cuaderno contiene pruebas de interpretación, rutas, calendario, decisión humana y tres pruebas aisladas con calendario simulado. NA-101 se ejecutó por separado en Windows y se verificó en Sheets. La traza integrada de esa corrida recibió HTTP 403. Las evidencias de ejecución se conservan en el reporte académico.
+## Unidad 5 — Agente inteligente local con OpenVINO
+
+Como continuación del proyecto de la Unidad 4, se desarrolló una versión local del agente Nido Alto mediante OpenVINO GenAI y el modelo Qwen2-0.5B-Instruct cuantizado en INT4.
+
+### Principales avances
+
+- Inferencia local mediante CPU.
+- Funcionamiento sin conexión a internet.
+- Validación determinista de pedidos.
+- Mitigación de respuestas inconsistentes del modelo.
+- Supervisión y aprobación humana.
+- Auditoría local estructurada.
+- Inventario de componentes de software SBOM mediante CycloneDX.
+- Verificación de integridad mediante SHA-256.
+- Pruebas de reproducibilidad en un entorno independiente.
+
+El prototipo utiliza datos sintéticos y no realiza confirmaciones comerciales reales.
+
+[Consultar el proyecto completo de la Unidad 5](./Unidad_5/README.md)
