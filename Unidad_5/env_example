@@ -1,0 +1,8 @@
+# Configuracion de referencia - Nido Alto U5
+MODEL_PATH=modelos/qwen2-int4
+DEVICE=CPU
+AUDIT_PATH=auditoria_u5.jsonl
+
+# No se requieren claves API para la inferencia local.
+# Archivo documental: el script actual utiliza
+# configuracion interna.
